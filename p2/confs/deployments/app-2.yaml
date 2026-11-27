@@ -5,7 +5,7 @@ metadata:
     app: app-2
   name: app-2
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
       app: app-2
@@ -15,7 +15,7 @@ spec:
         app: app-2
     spec:
       containers:
-      - image: paulbouwer/hello-kubernetes:1.10
+      - image: paulbouwer/hello-kubernetes:1.11
         name: hello-kubernetes
         env:
         - name: MESSAGE

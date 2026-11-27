@@ -15,7 +15,7 @@ spec:
         app: app-1
     spec:
       containers:
-      - image: paulbouwer/hello-kubernetes:1.10
+      - image: paulbouwer/hello-kubernetes:1.11
         name: hello-kubernetes
         env:
         - name: MESSAGE
