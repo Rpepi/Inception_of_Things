@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-if ["$EUID" -ne 0 ]; then
+if [ "$EUID" -ne 0 ]; then
     echo "run this script with sudo: sudo $0" >&2
     exit 1
 fi
@@ -22,7 +22,7 @@ if ! command -v docker >/dev/null 2>&1; then
   chmod a+r /etc/apt/keyrings/docker.asc
 
   # Add Docker's official repository
-  CODENAME=$(. /etc/os-release && echo "$VERSION_CODENAME")
+  CODENAME=$(./etc/os-release && echo "$VERSION_CODENAME")
   echo "deb [arch=$ARCH signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian $CODENAME stable" \
     > /etc/apt/sources.list.d/docker.list
 
@@ -62,4 +62,4 @@ docker --version
 kubectl version --client
 k3d version
 echo
-echo "Done. Log out and back in (or run 'newgrp docker') to use docker without sudo."
+echo "Done. Log out and back in (or run 'newgrp docker') to use docker without sudo."git@github.com:Rpepi/rpepi_playground.gitgit@github.com:Rpepi/rpepi_playground.git
